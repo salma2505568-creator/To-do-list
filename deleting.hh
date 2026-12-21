@@ -5,8 +5,9 @@
 #include <QDate>
 #include <vector>
 
-struct Task
+class Task
 {
+public:
     int id = 0;
     QString title;
     QString description;
@@ -17,10 +18,9 @@ struct Task
 
 class AVLTree
 {
-private:
-
-    struct Node
+    class Node
     {
+    public:
         Task task;
         Node* left;
         Node* right;
